@@ -78,6 +78,18 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akuachille&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
 </div>
 
+<!-- Row 1: General Stats & Top Languages -->
+<p align="center">
+  <img src="https://vercel.app" alt="akuachille's GitHub Stats" width="48%" />
+  <img src="https://vercel.app" alt="akuachille's Top Languages" width="48%" />
+</p>
+
+<!-- Row 2: Contribution Streak Counter -->
+<p align="center">
+  <img src="https://demolab.com" alt="akuachille's Commit Streak" width="97%" />
+</p>
+
+
 ## Let's Connect
 
 - 📧 **Email:** [akuachille2006@gmail.com](mailto:akuachille2006@gmail.com)
