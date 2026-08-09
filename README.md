@@ -74,8 +74,8 @@
 ## GitHub Stats
 <!-- Row 1: General Stats & Top Languages -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akuachille&show_icons=true&theme=radial" alt="akuachille's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akuachille&layout=compact&theme=radial" alt="akuachille's Top Languages" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=akuachille&show_icons=true&theme=radial" alt="akuachille's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=akuachille&layout=compact&theme=radial" alt="akuachille's Top Languages" width="48%" />
 </p>
 
 <!-- Row 2: Contribution Streak Counter -->
