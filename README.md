@@ -72,17 +72,38 @@
 | [📅 DayCraft](https://github.com/akuachille/DayCraft) | Zero-backend productivity app for habit tracking and schedule sharing | CSS, JS |
 
 ## GitHub Stats
-<!-- Row 1: General Stats & Top Languages -->
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=akuachille&show_icons=true&theme=radial" alt="akuachille's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=akuachille&layout=compact&theme=radial" alt="akuachille's Top Languages" width="48%" />
-</p>
+<!-- GitHub Stats Section -->
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<!-- Row 2: Contribution Streak Counter -->
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akuachille&theme=radial" alt="akuachille's Commit Streak" width="97%" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img
+        src="https://github-readme-stats-eight-theta.vercel.app/api?username=akuachille&show_icons=true&theme=radical&hide_border=false&border_radius=12"
+        alt="Aku Achille's GitHub Stats"
+        width="100%"
+      />
+    </td>
 
+    <td align="center" width="50%">
+      <img
+        src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=akuachille&layout=compact&theme=radical&hide_border=false&border_radius=12"
+        alt="Aku Achille's Top Languages"
+        width="100%"
+      />
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center">
+      <img
+        src="https://github-readme-streak-stats.herokuapp.com/?user=akuachille&theme=radical&hide_border=false&border_radius=12"
+        alt="Aku Achille's Commit Streak"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 ## Let's Connect
 
