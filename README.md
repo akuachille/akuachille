@@ -3,7 +3,7 @@
 # Hi, I'm Achille 👋
 ### AKUZWE Aine Achille · Product Owner & Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+write+the+spec.;AI+agents+build+it.;I+ship+it.;Fintech+%C3%97+Code+%C3%97+Product." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+write+the+spec.;I+build+it+1+commit+at+a+time.;I+ship+it.;Fintech+%C3%97+Code+%C3%97+Product." alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/akuzwe-aine-achille-461488379/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -18,7 +18,6 @@
 ## About Me
 
 - 🧭 Product owner & developer based in **Kigali, Rwanda** — working across web, mobile, and academic/business tooling
-- 🏗️ I favor writing **detailed, agent-ready specs** and handing them to coding agents (Claude Code, Cursor) over building every line myself — spec quality is where I add the most leverage
 - 🔭 Currently building:
   - **Ledger Sentinel** — a financial reconciliation agent with AI-agent observability & evaluation built in, designed as a portfolio piece for the 2026 AI-native job market
   - A **School Hostel Management System** for universities and higher-ed institutions
